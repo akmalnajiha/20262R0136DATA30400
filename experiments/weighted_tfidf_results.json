@@ -1,0 +1,92 @@
+[
+    {
+        "name": "A_mild_weighting",
+        "weights": {
+            "title": 3,
+            "store": 2,
+            "features": 1,
+            "description": 1
+        },
+        "metrics": {
+            "Recall@1": 0.1805,
+            "Recall@5": 0.3385,
+            "Recall@10": 0.432,
+            "Recall@20": 0.5265,
+            "Recall@50": 0.6635,
+            "Recall@100": 0.757
+        },
+        "runtime_seconds": 21.22150754928589
+    },
+    {
+        "name": "B_strong_title",
+        "weights": {
+            "title": 5,
+            "store": 2,
+            "features": 1,
+            "description": 1
+        },
+        "metrics": {
+            "Recall@1": 0.184,
+            "Recall@5": 0.347,
+            "Recall@10": 0.4355,
+            "Recall@20": 0.5335,
+            "Recall@50": 0.669,
+            "Recall@100": 0.7645
+        },
+        "runtime_seconds": 22.198494911193848
+    },
+    {
+        "name": "C_title_features",
+        "weights": {
+            "title": 5,
+            "store": 2,
+            "features": 2,
+            "description": 1
+        },
+        "metrics": {
+            "Recall@1": 0.176,
+            "Recall@5": 0.328,
+            "Recall@10": 0.4265,
+            "Recall@20": 0.527,
+            "Recall@50": 0.653,
+            "Recall@100": 0.746
+        },
+        "runtime_seconds": 26.886270761489868
+    },
+    {
+        "name": "D_no_description",
+        "weights": {
+            "title": 5,
+            "store": 2,
+            "features": 2,
+            "description": 0
+        },
+        "metrics": {
+            "Recall@1": 0.1565,
+            "Recall@5": 0.316,
+            "Recall@10": 0.408,
+            "Recall@20": 0.506,
+            "Recall@50": 0.619,
+            "Recall@100": 0.7195
+        },
+        "runtime_seconds": 22.009494304656982
+    },
+    {
+        "name": "E_title_dominant",
+        "weights": {
+            "title": 10,
+            "store": 3,
+            "features": 1,
+            "description": 1
+        },
+        "metrics": {
+            "Recall@1": 0.1895,
+            "Recall@5": 0.3435,
+            "Recall@10": 0.438,
+            "Recall@20": 0.534,
+            "Recall@50": 0.675,
+            "Recall@100": 0.766
+        },
+        "runtime_seconds": 24.386849880218506
+    }
+]
