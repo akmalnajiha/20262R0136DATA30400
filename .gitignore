@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private dataset
+data/
+
+# Generated outputs
+checkpoints/
+submissions/
+
+# Virtual environment
+.venv/
+
+# API keys
+.env
+
