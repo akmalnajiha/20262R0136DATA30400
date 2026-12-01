@@ -1,0 +1,107 @@
+[
+    {
+        "name": "A_bm25_standard",
+        "k1": 1.5,
+        "b": 0.75,
+        "weighted": false,
+        "weights": null,
+        "query_tf": "log1p",
+        "metrics": {
+            "Recall@1": 0.078,
+            "Recall@5": 0.189,
+            "Recall@10": 0.254,
+            "Recall@20": 0.3515,
+            "Recall@50": 0.4705,
+            "Recall@100": 0.553
+        },
+        "runtime_seconds": 16.102603912353516
+    },
+    {
+        "name": "B_bm25_weighted",
+        "k1": 1.5,
+        "b": 0.75,
+        "weighted": true,
+        "weights": {
+            "title": 10,
+            "store": 3,
+            "features": 1,
+            "description": 1
+        },
+        "query_tf": "log1p",
+        "metrics": {
+            "Recall@1": 0.081,
+            "Recall@5": 0.1855,
+            "Recall@10": 0.25,
+            "Recall@20": 0.329,
+            "Recall@50": 0.456,
+            "Recall@100": 0.54
+        },
+        "runtime_seconds": 19.08346915245056
+    },
+    {
+        "name": "C_bm25_low_normalization",
+        "k1": 1.5,
+        "b": 0.25,
+        "weighted": true,
+        "weights": {
+            "title": 10,
+            "store": 3,
+            "features": 1,
+            "description": 1
+        },
+        "query_tf": "log1p",
+        "metrics": {
+            "Recall@1": 0.036,
+            "Recall@5": 0.105,
+            "Recall@10": 0.1545,
+            "Recall@20": 0.219,
+            "Recall@50": 0.3245,
+            "Recall@100": 0.415
+        },
+        "runtime_seconds": 18.984631299972534
+    },
+    {
+        "name": "D_bm25_high_saturation",
+        "k1": 0.8,
+        "b": 0.75,
+        "weighted": true,
+        "weights": {
+            "title": 10,
+            "store": 3,
+            "features": 1,
+            "description": 1
+        },
+        "query_tf": "log1p",
+        "metrics": {
+            "Recall@1": 0.053,
+            "Recall@5": 0.131,
+            "Recall@10": 0.1835,
+            "Recall@20": 0.2465,
+            "Recall@50": 0.3585,
+            "Recall@100": 0.453
+        },
+        "runtime_seconds": 18.94444441795349
+    },
+    {
+        "name": "E_bm25_low_saturation",
+        "k1": 2.0,
+        "b": 0.75,
+        "weighted": true,
+        "weights": {
+            "title": 10,
+            "store": 3,
+            "features": 1,
+            "description": 1
+        },
+        "query_tf": "log1p",
+        "metrics": {
+            "Recall@1": 0.0955,
+            "Recall@5": 0.211,
+            "Recall@10": 0.283,
+            "Recall@20": 0.368,
+            "Recall@50": 0.501,
+            "Recall@100": 0.5875
+        },
+        "runtime_seconds": 18.47235369682312
+    }
+]
