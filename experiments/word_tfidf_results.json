@@ -1,0 +1,21 @@
+{
+    "model": "word_tfidf",
+    "ngram_range": [
+        1,
+        2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "max_features": 200000,
+    "sublinear_tf": true,
+    "validation_queries": 2000,
+    "metrics": {
+        "Recall@1": 0.151,
+        "Recall@5": 0.3005,
+        "Recall@10": 0.3905,
+        "Recall@20": 0.4985,
+        "Recall@50": 0.631,
+        "Recall@100": 0.729
+    },
+    "runtime_seconds": 22.91185188293457
+}
