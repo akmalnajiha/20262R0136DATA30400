@@ -1,0 +1,63 @@
+{
+    "model": "bert-base-uncased",
+    "method": "shared_dual_encoder",
+    "loss": "symmetric_contrastive",
+    "training_pairs": 18000,
+    "validation_queries": 2000,
+    "batch_size": 32,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "temperature": 0.05,
+    "query_max_length": 256,
+    "product_max_length": 256,
+    "bf16": true,
+    "best_epoch": 3,
+    "best_recall_at_10": 0.471,
+    "history": [
+        {
+            "epoch": 1,
+            "train_loss": 0.4047360875912249,
+            "in_batch_accuracy": 0.8875667259786477,
+            "metrics": {
+                "Recall@1": 0.137,
+                "Recall@5": 0.317,
+                "Recall@10": 0.417,
+                "Recall@20": 0.538,
+                "Recall@50": 0.6995,
+                "Recall@100": 0.8185,
+                "Recall@200": 0.9025
+            },
+            "runtime_seconds": 319.36068296432495
+        },
+        {
+            "epoch": 2,
+            "train_loss": 0.10795613657765991,
+            "in_batch_accuracy": 0.962577846975089,
+            "metrics": {
+                "Recall@1": 0.165,
+                "Recall@5": 0.3495,
+                "Recall@10": 0.4505,
+                "Recall@20": 0.5715,
+                "Recall@50": 0.731,
+                "Recall@100": 0.8415,
+                "Recall@200": 0.9205
+            },
+            "runtime_seconds": 323.35252261161804
+        },
+        {
+            "epoch": 3,
+            "train_loss": 0.07132861890177179,
+            "in_batch_accuracy": 0.9745329181494662,
+            "metrics": {
+                "Recall@1": 0.171,
+                "Recall@5": 0.362,
+                "Recall@10": 0.471,
+                "Recall@20": 0.5845,
+                "Recall@50": 0.7435,
+                "Recall@100": 0.852,
+                "Recall@200": 0.9245
+            },
+            "runtime_seconds": 322.97598147392273
+        }
+    ]
+}
