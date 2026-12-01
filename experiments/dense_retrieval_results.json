@@ -1,0 +1,63 @@
+{
+    "model": "google-bert/bert-base-uncased",
+    "fine_tuned": false,
+    "pooling": "mean",
+    "max_length": 512,
+    "encode_batch_size": 32,
+    "candidate_k": 200,
+    "experiments": [
+        {
+            "name": "A_full_combined",
+            "metrics": {
+                "Recall@1": 0.0045,
+                "Recall@5": 0.0115,
+                "Recall@10": 0.0225,
+                "Recall@20": 0.039,
+                "Recall@50": 0.068,
+                "Recall@100": 0.0925,
+                "Recall@200": 0.131
+            },
+            "retrieval_runtime_seconds": 0.45461511611938477
+        },
+        {
+            "name": "B_full_individual",
+            "metrics": {
+                "Recall@1": 0.0025,
+                "Recall@5": 0.0095,
+                "Recall@10": 0.0185,
+                "Recall@20": 0.0295,
+                "Recall@50": 0.049,
+                "Recall@100": 0.0875,
+                "Recall@200": 0.127
+            },
+            "retrieval_runtime_seconds": 0.08148741722106934
+        },
+        {
+            "name": "C_short_individual",
+            "metrics": {
+                "Recall@1": 0.0015,
+                "Recall@5": 0.0045,
+                "Recall@10": 0.01,
+                "Recall@20": 0.0175,
+                "Recall@50": 0.033,
+                "Recall@100": 0.055,
+                "Recall@200": 0.086
+            },
+            "retrieval_runtime_seconds": 0.08017420768737793
+        }
+    ],
+    "best_configuration": {
+        "name": "A_full_combined",
+        "metrics": {
+            "Recall@1": 0.0045,
+            "Recall@5": 0.0115,
+            "Recall@10": 0.0225,
+            "Recall@20": 0.039,
+            "Recall@50": 0.068,
+            "Recall@100": 0.0925,
+            "Recall@200": 0.131
+        },
+        "retrieval_runtime_seconds": 0.45461511611938477
+    },
+    "total_runtime_seconds": 267.90817952156067
+}
