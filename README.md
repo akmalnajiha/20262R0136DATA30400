@@ -144,3 +144,34 @@ equivalent private leaderboard performance.
 Exact final fusion reproduction was verified.
 Full clean-environment retraining and dependency
 installation have not been independently verified.
+
+## Pretrained Models and Reproduction Artifacts
+
+The trained models and intermediate artifacts are
+available at:
+
+https://drive.google.com/drive/folders/1VP5NIRni_CJuVq523Hwvy0HNgO2x0JF2?usp=sharing
+
+The folder contains:
+
+- final_models.tar
+- retrieval_resources.tar
+- final_reproduction.tar
+- SHA256SUMS.txt
+
+Download the archives into the repository root
+before following the instructions below.
+
+Extract the archives from the repository root:
+
+    tar -xf final_models.tar
+    tar -xf retrieval_resources.tar
+    tar -xf final_reproduction.tar
+
+To reproduce the final submission from saved scores:
+
+    python src/E25B_submit.py
+    bash verify_final.sh
+
+The saved artifacts support exact final fusion
+reproduction without retraining.
