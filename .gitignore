@@ -240,3 +240,6 @@ submissions/
 *.zip
 *.tar.gz
 logs/
+
+backups/
+*.tar
