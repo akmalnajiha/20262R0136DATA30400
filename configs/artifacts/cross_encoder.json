@@ -1,0 +1,1 @@
+{"epoch": 2, "cross_encoder_weight": 0.4, "baseline_weight": 0.6, "metrics": {"Recall@1": 0.3165, "Recall@5": 0.58, "Recall@10": 0.6725, "Recall@20": 0.7605, "Recall@50": 0.86, "Recall@100": 0.9095, "Recall@200": 0.9515}}

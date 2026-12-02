@@ -1,0 +1,779 @@
+{
+    "standalone_models": {
+        "word_tfidf": {
+            "Recall@1": 0.1895,
+            "Recall@5": 0.3425,
+            "Recall@10": 0.437,
+            "Recall@20": 0.536,
+            "Recall@50": 0.675,
+            "Recall@100": 0.7655,
+            "Recall@200": 0.837
+        },
+        "char_tfidf": {
+            "Recall@1": 0.1705,
+            "Recall@5": 0.3205,
+            "Recall@10": 0.416,
+            "Recall@20": 0.5005,
+            "Recall@50": 0.6275,
+            "Recall@100": 0.711,
+            "Recall@200": 0.7835
+        },
+        "fine_tuned_bert": {
+            "Recall@1": 0.1695,
+            "Recall@5": 0.365,
+            "Recall@10": 0.467,
+            "Recall@20": 0.5805,
+            "Recall@50": 0.7425,
+            "Recall@100": 0.8525,
+            "Recall@200": 0.9255
+        }
+    },
+    "candidate_union_coverage": {
+        "word_char": 0.8765,
+        "word_neural": 0.96,
+        "char_neural": 0.9575,
+        "all_models": 0.9655
+    },
+    "candidate_k": 200,
+    "experiments": [
+        {
+            "name": "E_balanced_hybrid",
+            "weights": [
+                2.0,
+                1.0,
+                3.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.231,
+                "Recall@5": 0.4725,
+                "Recall@10": 0.5765,
+                "Recall@20": 0.6735,
+                "Recall@50": 0.804,
+                "Recall@100": 0.8895,
+                "Recall@200": 0.939
+            }
+        },
+        {
+            "name": "E_balanced_hybrid",
+            "weights": [
+                2.0,
+                1.0,
+                3.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.237,
+                "Recall@5": 0.472,
+                "Recall@10": 0.575,
+                "Recall@20": 0.671,
+                "Recall@50": 0.7985,
+                "Recall@100": 0.888,
+                "Recall@200": 0.938
+            }
+        },
+        {
+            "name": "C_neural_dominant",
+            "weights": [
+                1.0,
+                1.0,
+                2.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.2355,
+                "Recall@5": 0.4715,
+                "Recall@10": 0.574,
+                "Recall@20": 0.6735,
+                "Recall@50": 0.7985,
+                "Recall@100": 0.8875,
+                "Recall@200": 0.9375
+            }
+        },
+        {
+            "name": "C_neural_dominant",
+            "weights": [
+                1.0,
+                1.0,
+                2.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.2315,
+                "Recall@5": 0.4745,
+                "Recall@10": 0.5735,
+                "Recall@20": 0.6715,
+                "Recall@50": 0.8075,
+                "Recall@100": 0.8905,
+                "Recall@200": 0.939
+            }
+        },
+        {
+            "name": "C_neural_dominant",
+            "weights": [
+                1.0,
+                1.0,
+                2.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.2345,
+                "Recall@5": 0.466,
+                "Recall@10": 0.5705,
+                "Recall@20": 0.6675,
+                "Recall@50": 0.794,
+                "Recall@100": 0.888,
+                "Recall@200": 0.9375
+            }
+        },
+        {
+            "name": "C_neural_dominant",
+            "weights": [
+                1.0,
+                1.0,
+                2.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.224,
+                "Recall@5": 0.4625,
+                "Recall@10": 0.569,
+                "Recall@20": 0.6725,
+                "Recall@50": 0.8085,
+                "Recall@100": 0.891,
+                "Recall@200": 0.9405
+            }
+        },
+        {
+            "name": "E_balanced_hybrid",
+            "weights": [
+                2.0,
+                1.0,
+                3.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.2265,
+                "Recall@5": 0.4625,
+                "Recall@10": 0.569,
+                "Recall@20": 0.6755,
+                "Recall@50": 0.8055,
+                "Recall@100": 0.8915,
+                "Recall@200": 0.9405
+            }
+        },
+        {
+            "name": "D_strong_neural",
+            "weights": [
+                2.0,
+                1.0,
+                4.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.216,
+                "Recall@5": 0.458,
+                "Recall@10": 0.566,
+                "Recall@20": 0.6675,
+                "Recall@50": 0.799,
+                "Recall@100": 0.8925,
+                "Recall@200": 0.941
+            }
+        },
+        {
+            "name": "D_strong_neural",
+            "weights": [
+                2.0,
+                1.0,
+                4.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.2265,
+                "Recall@5": 0.451,
+                "Recall@10": 0.5635,
+                "Recall@20": 0.668,
+                "Recall@50": 0.803,
+                "Recall@100": 0.894,
+                "Recall@200": 0.941
+            }
+        },
+        {
+            "name": "E_balanced_hybrid",
+            "weights": [
+                2.0,
+                1.0,
+                3.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.237,
+                "Recall@5": 0.465,
+                "Recall@10": 0.5635,
+                "Recall@20": 0.6655,
+                "Recall@50": 0.794,
+                "Recall@100": 0.888,
+                "Recall@200": 0.937
+            }
+        },
+        {
+            "name": "D_strong_neural",
+            "weights": [
+                2.0,
+                1.0,
+                4.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.229,
+                "Recall@5": 0.4525,
+                "Recall@10": 0.561,
+                "Recall@20": 0.6715,
+                "Recall@50": 0.8105,
+                "Recall@100": 0.8925,
+                "Recall@200": 0.942
+            }
+        },
+        {
+            "name": "G_word_bert",
+            "weights": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.215,
+                "Recall@5": 0.4485,
+                "Recall@10": 0.5595,
+                "Recall@20": 0.669,
+                "Recall@50": 0.7965,
+                "Recall@100": 0.879,
+                "Recall@200": 0.9345
+            }
+        },
+        {
+            "name": "A_equal",
+            "weights": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.229,
+                "Recall@5": 0.4435,
+                "Recall@10": 0.559,
+                "Recall@20": 0.6595,
+                "Recall@50": 0.787,
+                "Recall@100": 0.871,
+                "Recall@200": 0.926
+            }
+        },
+        {
+            "name": "D_strong_neural",
+            "weights": [
+                2.0,
+                1.0,
+                4.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.2295,
+                "Recall@5": 0.456,
+                "Recall@10": 0.558,
+                "Recall@20": 0.671,
+                "Recall@50": 0.8065,
+                "Recall@100": 0.894,
+                "Recall@200": 0.9415
+            }
+        },
+        {
+            "name": "A_equal",
+            "weights": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.2315,
+                "Recall@5": 0.448,
+                "Recall@10": 0.5555,
+                "Recall@20": 0.6575,
+                "Recall@50": 0.784,
+                "Recall@100": 0.871,
+                "Recall@200": 0.9265
+            }
+        },
+        {
+            "name": "A_equal",
+            "weights": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.22,
+                "Recall@5": 0.446,
+                "Recall@10": 0.554,
+                "Recall@20": 0.649,
+                "Recall@50": 0.7905,
+                "Recall@100": 0.87,
+                "Recall@200": 0.926
+            }
+        },
+        {
+            "name": "G_word_bert",
+            "weights": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.216,
+                "Recall@5": 0.46,
+                "Recall@10": 0.5535,
+                "Recall@20": 0.671,
+                "Recall@50": 0.796,
+                "Recall@100": 0.879,
+                "Recall@200": 0.9345
+            }
+        },
+        {
+            "name": "G_word_bert",
+            "weights": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.2245,
+                "Recall@5": 0.465,
+                "Recall@10": 0.5525,
+                "Recall@20": 0.667,
+                "Recall@50": 0.793,
+                "Recall@100": 0.8785,
+                "Recall@200": 0.9345
+            }
+        },
+        {
+            "name": "H_char_bert",
+            "weights": [
+                0.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.206,
+                "Recall@5": 0.4415,
+                "Recall@10": 0.5515,
+                "Recall@20": 0.65,
+                "Recall@50": 0.7805,
+                "Recall@100": 0.8715,
+                "Recall@200": 0.928
+            }
+        },
+        {
+            "name": "G_word_bert",
+            "weights": [
+                1.0,
+                0.0,
+                1.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.2295,
+                "Recall@5": 0.4575,
+                "Recall@10": 0.55,
+                "Recall@20": 0.6565,
+                "Recall@50": 0.793,
+                "Recall@100": 0.8795,
+                "Recall@200": 0.9345
+            }
+        },
+        {
+            "name": "A_equal",
+            "weights": [
+                1.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.215,
+                "Recall@5": 0.4435,
+                "Recall@10": 0.548,
+                "Recall@20": 0.6445,
+                "Recall@50": 0.79,
+                "Recall@100": 0.87,
+                "Recall@200": 0.9245
+            }
+        },
+        {
+            "name": "H_char_bert",
+            "weights": [
+                0.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.2055,
+                "Recall@5": 0.4305,
+                "Recall@10": 0.547,
+                "Recall@20": 0.649,
+                "Recall@50": 0.783,
+                "Recall@100": 0.872,
+                "Recall@200": 0.928
+            }
+        },
+        {
+            "name": "H_char_bert",
+            "weights": [
+                0.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.2085,
+                "Recall@5": 0.445,
+                "Recall@10": 0.544,
+                "Recall@20": 0.6435,
+                "Recall@50": 0.7745,
+                "Recall@100": 0.871,
+                "Recall@200": 0.928
+            }
+        },
+        {
+            "name": "H_char_bert",
+            "weights": [
+                0.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.2135,
+                "Recall@5": 0.4375,
+                "Recall@10": 0.5345,
+                "Recall@20": 0.64,
+                "Recall@50": 0.7725,
+                "Recall@100": 0.871,
+                "Recall@200": 0.928
+            }
+        },
+        {
+            "name": "B_word_dominant",
+            "weights": [
+                2.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.2275,
+                "Recall@5": 0.412,
+                "Recall@10": 0.526,
+                "Recall@20": 0.639,
+                "Recall@50": 0.7785,
+                "Recall@100": 0.859,
+                "Recall@200": 0.917
+            }
+        },
+        {
+            "name": "B_word_dominant",
+            "weights": [
+                2.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.2265,
+                "Recall@5": 0.419,
+                "Recall@10": 0.5235,
+                "Recall@20": 0.633,
+                "Recall@50": 0.781,
+                "Recall@100": 0.858,
+                "Recall@200": 0.917
+            }
+        },
+        {
+            "name": "B_word_dominant",
+            "weights": [
+                2.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.218,
+                "Recall@5": 0.4245,
+                "Recall@10": 0.5235,
+                "Recall@20": 0.6235,
+                "Recall@50": 0.767,
+                "Recall@100": 0.8525,
+                "Recall@200": 0.913
+            }
+        },
+        {
+            "name": "B_word_dominant",
+            "weights": [
+                2.0,
+                1.0,
+                1.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.2205,
+                "Recall@5": 0.424,
+                "Recall@10": 0.5195,
+                "Recall@20": 0.6255,
+                "Recall@50": 0.774,
+                "Recall@100": 0.855,
+                "Recall@200": 0.9135
+            }
+        },
+        {
+            "name": "F_strong_lexical",
+            "weights": [
+                4.0,
+                2.0,
+                1.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.218,
+                "Recall@5": 0.398,
+                "Recall@10": 0.495,
+                "Recall@20": 0.598,
+                "Recall@50": 0.7315,
+                "Recall@100": 0.8205,
+                "Recall@200": 0.8865
+            }
+        },
+        {
+            "name": "F_strong_lexical",
+            "weights": [
+                4.0,
+                2.0,
+                1.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.2175,
+                "Recall@5": 0.3905,
+                "Recall@10": 0.4915,
+                "Recall@20": 0.603,
+                "Recall@50": 0.76,
+                "Recall@100": 0.843,
+                "Recall@200": 0.9
+            }
+        },
+        {
+            "name": "F_strong_lexical",
+            "weights": [
+                4.0,
+                2.0,
+                1.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.218,
+                "Recall@5": 0.3955,
+                "Recall@10": 0.4905,
+                "Recall@20": 0.5985,
+                "Recall@50": 0.7365,
+                "Recall@100": 0.8285,
+                "Recall@200": 0.893
+            }
+        },
+        {
+            "name": "F_strong_lexical",
+            "weights": [
+                4.0,
+                2.0,
+                1.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.218,
+                "Recall@5": 0.3935,
+                "Recall@10": 0.4875,
+                "Recall@20": 0.599,
+                "Recall@50": 0.7465,
+                "Recall@100": 0.8395,
+                "Recall@200": 0.897
+            }
+        },
+        {
+            "name": "J_neural_reference",
+            "weights": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.1695,
+                "Recall@5": 0.365,
+                "Recall@10": 0.467,
+                "Recall@20": 0.5805,
+                "Recall@50": 0.7425,
+                "Recall@100": 0.8525,
+                "Recall@200": 0.9255
+            }
+        },
+        {
+            "name": "J_neural_reference",
+            "weights": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.1695,
+                "Recall@5": 0.365,
+                "Recall@10": 0.467,
+                "Recall@20": 0.5805,
+                "Recall@50": 0.7425,
+                "Recall@100": 0.8525,
+                "Recall@200": 0.9255
+            }
+        },
+        {
+            "name": "J_neural_reference",
+            "weights": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.1695,
+                "Recall@5": 0.365,
+                "Recall@10": 0.467,
+                "Recall@20": 0.5805,
+                "Recall@50": 0.7425,
+                "Recall@100": 0.8525,
+                "Recall@200": 0.9255
+            }
+        },
+        {
+            "name": "J_neural_reference",
+            "weights": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.1695,
+                "Recall@5": 0.365,
+                "Recall@10": 0.467,
+                "Recall@20": 0.5805,
+                "Recall@50": 0.7425,
+                "Recall@100": 0.8525,
+                "Recall@200": 0.9255
+            }
+        },
+        {
+            "name": "I_lexical_reference",
+            "weights": [
+                2.0,
+                1.0,
+                0.0
+            ],
+            "rrf_k": 5,
+            "metrics": {
+                "Recall@1": 0.2015,
+                "Recall@5": 0.364,
+                "Recall@10": 0.461,
+                "Recall@20": 0.5625,
+                "Recall@50": 0.6935,
+                "Recall@100": 0.787,
+                "Recall@200": 0.8515
+            }
+        },
+        {
+            "name": "I_lexical_reference",
+            "weights": [
+                2.0,
+                1.0,
+                0.0
+            ],
+            "rrf_k": 10,
+            "metrics": {
+                "Recall@1": 0.2005,
+                "Recall@5": 0.362,
+                "Recall@10": 0.46,
+                "Recall@20": 0.5595,
+                "Recall@50": 0.6965,
+                "Recall@100": 0.787,
+                "Recall@200": 0.8515
+            }
+        },
+        {
+            "name": "I_lexical_reference",
+            "weights": [
+                2.0,
+                1.0,
+                0.0
+            ],
+            "rrf_k": 20,
+            "metrics": {
+                "Recall@1": 0.1995,
+                "Recall@5": 0.36,
+                "Recall@10": 0.4575,
+                "Recall@20": 0.556,
+                "Recall@50": 0.696,
+                "Recall@100": 0.784,
+                "Recall@200": 0.8505
+            }
+        },
+        {
+            "name": "I_lexical_reference",
+            "weights": [
+                2.0,
+                1.0,
+                0.0
+            ],
+            "rrf_k": 30,
+            "metrics": {
+                "Recall@1": 0.1975,
+                "Recall@5": 0.3575,
+                "Recall@10": 0.4565,
+                "Recall@20": 0.557,
+                "Recall@50": 0.6945,
+                "Recall@100": 0.783,
+                "Recall@200": 0.851
+            }
+        }
+    ],
+    "best_configuration": {
+        "name": "E_balanced_hybrid",
+        "weights": [
+            2.0,
+            1.0,
+            3.0
+        ],
+        "rrf_k": 20,
+        "metrics": {
+            "Recall@1": 0.231,
+            "Recall@5": 0.4725,
+            "Recall@10": 0.5765,
+            "Recall@20": 0.6735,
+            "Recall@50": 0.804,
+            "Recall@100": 0.8895,
+            "Recall@200": 0.939
+        }
+    },
+    "total_runtime_seconds": 320.85324001312256
+}

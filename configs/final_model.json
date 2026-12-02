@@ -1,0 +1,40 @@
+{
+  "experiment": "E24_A",
+  "seed": 42,
+  "validation_ratio": 0.1,
+  "catalog_size": 50000,
+  "training_queries": 18000,
+  "validation_queries": 2000,
+  "test_queries": 19858,
+  "retrieval": {
+    "original_candidate_k": 200,
+    "expanded_candidate_k": 300,
+    "dense_model_order": ["Original", "E12", "E14"],
+    "ensemble_weights": {
+      "E15_A": [0.3, 0.0, 0.7],
+      "E15_B": [0.2, 0.3, 0.5],
+      "E15_C": [0.5, 0.0, 0.5]
+    }
+  },
+  "lightgbm": {
+    "model": "E22_E2",
+    "feature_count": 58,
+    "objective": "lambdarank",
+    "num_leaves": 31,
+    "best_iteration": 187
+  },
+  "cross_encoder": {
+    "best_epoch": 2,
+    "candidate_k": 100,
+    "max_length": 384
+  },
+  "fusion": {
+    "rrf_k": 5,
+    "rank_ce_weight": 0.43,
+    "score_ce_weight": 0.5,
+    "score_mix": 0.75
+  },
+  "output_top_k": 10,
+  "validation_recall_at_10": 0.6885,
+  "kaggle_public_score": 0.70792
+}

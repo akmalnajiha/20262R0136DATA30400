@@ -1,0 +1,11 @@
+{
+  "experiment": "E24_A",
+  "validation_recall_at_10": 0.6885,
+  "kaggle_public_score": 0.70792,
+  "submission": "submissions/optimized/E24_A/2024320321_final.csv",
+  "seed": 42,
+  "rrf_k": 5,
+  "rank_ce_weight": 0.43,
+  "score_ce_weight": 0.5,
+  "score_mix": 0.75
+}

@@ -1,0 +1,15 @@
+{
+    "configuration": "A_conservative",
+    "lightgbm_weight": 0.9,
+    "rrf_weight": 0.1,
+    "metrics": {
+        "Recall@1": 0.3095,
+        "Recall@5": 0.5325,
+        "Recall@10": 0.6215,
+        "Recall@20": 0.714,
+        "Recall@50": 0.8325,
+        "Recall@100": 0.9095,
+        "Recall@200": 0.9515
+    },
+    "model_file": "A_conservative.txt"
+}

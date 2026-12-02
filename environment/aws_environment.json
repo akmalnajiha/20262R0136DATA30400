@@ -1,0 +1,8 @@
+{
+  "python": "3.10.22",
+  "platform": "Linux-6.12.115-140.210.amzn2023.x86_64-x86_64-with-glibc2.34",
+  "torch": "2.12.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA L4",
+  "seed": 42
+}

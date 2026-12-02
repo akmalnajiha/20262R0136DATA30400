@@ -1,0 +1,240 @@
+[
+  {
+    "name": "E22_A3",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 15,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "lambdarank",
+      "lambdarank_truncation_level": 13
+    },
+    "best_iteration": 137,
+    "pure_metrics": {
+      "Recall@1": 0.305,
+      "Recall@5": 0.5275,
+      "Recall@10": 0.625,
+      "Recall@20": 0.7155,
+      "Recall@50": 0.835,
+      "Recall@100": 0.908,
+      "Recall@200": 0.9525
+    },
+    "blended_metrics": {
+      "Recall@1": 0.3055,
+      "Recall@5": 0.5275,
+      "Recall@10": 0.6245,
+      "Recall@20": 0.7115,
+      "Recall@50": 0.834,
+      "Recall@100": 0.9085,
+      "Recall@200": 0.953
+    },
+    "runtime_seconds": 56.604562282562256
+  },
+  {
+    "name": "E22_A2",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "lambdarank",
+      "lambdarank_truncation_level": 20
+    },
+    "best_iteration": 111,
+    "pure_metrics": {
+      "Recall@1": 0.3065,
+      "Recall@5": 0.532,
+      "Recall@10": 0.624,
+      "Recall@20": 0.714,
+      "Recall@50": 0.8345,
+      "Recall@100": 0.9075,
+      "Recall@200": 0.952
+    },
+    "blended_metrics": {
+      "Recall@1": 0.304,
+      "Recall@5": 0.535,
+      "Recall@10": 0.6215,
+      "Recall@20": 0.7125,
+      "Recall@50": 0.8335,
+      "Recall@100": 0.909,
+      "Recall@200": 0.9525
+    },
+    "runtime_seconds": 57.38543367385864
+  },
+  {
+    "name": "E22_A4",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "rank_xendcg"
+    },
+    "best_iteration": 84,
+    "pure_metrics": {
+      "Recall@1": 0.292,
+      "Recall@5": 0.5215,
+      "Recall@10": 0.617,
+      "Recall@20": 0.711,
+      "Recall@50": 0.834,
+      "Recall@100": 0.9005,
+      "Recall@200": 0.948
+    },
+    "blended_metrics": {
+      "Recall@1": 0.292,
+      "Recall@5": 0.522,
+      "Recall@10": 0.615,
+      "Recall@20": 0.7095,
+      "Recall@50": 0.83,
+      "Recall@100": 0.902,
+      "Recall@200": 0.9465
+    },
+    "runtime_seconds": 32.7172737121582
+  },
+  {
+    "name": "E22_A1",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "lambdarank",
+      "lambdarank_truncation_level": 10
+    },
+    "best_iteration": 9,
+    "pure_metrics": {
+      "Recall@1": 0.2885,
+      "Recall@5": 0.51,
+      "Recall@10": 0.6155,
+      "Recall@20": 0.7025,
+      "Recall@50": 0.821,
+      "Recall@100": 0.904,
+      "Recall@200": 0.949
+    },
+    "blended_metrics": {
+      "Recall@1": 0.287,
+      "Recall@5": 0.517,
+      "Recall@10": 0.613,
+      "Recall@20": 0.7025,
+      "Recall@50": 0.823,
+      "Recall@100": 0.903,
+      "Recall@200": 0.95
+    },
+    "runtime_seconds": 19.96476936340332
+  },
+  {
+    "name": "E22_B1",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "binary"
+    },
+    "best_iteration": 87,
+    "pure_metrics": {
+      "Recall@1": 0.292,
+      "Recall@5": 0.513,
+      "Recall@10": 0.611,
+      "Recall@20": 0.7055,
+      "Recall@50": 0.8335,
+      "Recall@100": 0.9055,
+      "Recall@200": 0.952
+    },
+    "blended_metrics": {
+      "Recall@1": 0.294,
+      "Recall@5": 0.516,
+      "Recall@10": 0.6085,
+      "Recall@20": 0.7025,
+      "Recall@50": 0.835,
+      "Recall@100": 0.9065,
+      "Recall@200": 0.9515
+    },
+    "runtime_seconds": 38.81114363670349
+  },
+  {
+    "name": "E22_B2",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "binary",
+      "scale_pos_weight": 50
+    },
+    "best_iteration": 1,
+    "pure_metrics": {
+      "Recall@1": 0.2045,
+      "Recall@5": 0.492,
+      "Recall@10": 0.5955,
+      "Recall@20": 0.6885,
+      "Recall@50": 0.8145,
+      "Recall@100": 0.8925,
+      "Recall@200": 0.938
+    },
+    "blended_metrics": {
+      "Recall@1": 0.247,
+      "Recall@5": 0.5075,
+      "Recall@10": 0.5955,
+      "Recall@20": 0.69,
+      "Recall@50": 0.8185,
+      "Recall@100": 0.8975,
+      "Recall@200": 0.9465
+    },
+    "runtime_seconds": 11.3326575756073
+  }
+]

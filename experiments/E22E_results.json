@@ -1,0 +1,162 @@
+[
+  {
+    "name": "E22_E2",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "lambdarank",
+      "lambdarank_truncation_level": 13
+    },
+    "best_iteration": 187,
+    "pure_metrics": {
+      "Recall@1": 0.3215,
+      "Recall@5": 0.5465,
+      "Recall@10": 0.641,
+      "Recall@20": 0.7265,
+      "Recall@50": 0.8385,
+      "Recall@100": 0.909,
+      "Recall@200": 0.9535
+    },
+    "blended_metrics": {
+      "Recall@1": 0.319,
+      "Recall@5": 0.544,
+      "Recall@10": 0.6365,
+      "Recall@20": 0.7265,
+      "Recall@50": 0.8415,
+      "Recall@100": 0.912,
+      "Recall@200": 0.9525
+    },
+    "runtime_seconds": 100.41185092926025
+  },
+  {
+    "name": "E22_E4",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 63,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "lambdarank",
+      "lambdarank_truncation_level": 13
+    },
+    "best_iteration": 199,
+    "pure_metrics": {
+      "Recall@1": 0.322,
+      "Recall@5": 0.5515,
+      "Recall@10": 0.64,
+      "Recall@20": 0.73,
+      "Recall@50": 0.8425,
+      "Recall@100": 0.9095,
+      "Recall@200": 0.9515
+    },
+    "blended_metrics": {
+      "Recall@1": 0.3255,
+      "Recall@5": 0.5445,
+      "Recall@10": 0.6325,
+      "Recall@20": 0.729,
+      "Recall@50": 0.8425,
+      "Recall@100": 0.9105,
+      "Recall@200": 0.9515
+    },
+    "runtime_seconds": 114.61127042770386
+  },
+  {
+    "name": "E22_E1",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 15,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "lambdarank",
+      "lambdarank_truncation_level": 13
+    },
+    "best_iteration": 118,
+    "pure_metrics": {
+      "Recall@1": 0.3215,
+      "Recall@5": 0.535,
+      "Recall@10": 0.635,
+      "Recall@20": 0.726,
+      "Recall@50": 0.841,
+      "Recall@100": 0.911,
+      "Recall@200": 0.9525
+    },
+    "blended_metrics": {
+      "Recall@1": 0.318,
+      "Recall@5": 0.5345,
+      "Recall@10": 0.631,
+      "Recall@20": 0.7235,
+      "Recall@50": 0.837,
+      "Recall@100": 0.913,
+      "Recall@200": 0.953
+    },
+    "runtime_seconds": 65.4236409664154
+  },
+  {
+    "name": "E22_E3",
+    "parameters": {
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 100,
+      "num_threads": 8,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "feature_fraction": 0.9,
+      "lambda_l1": 0.1,
+      "lambda_l2": 1,
+      "max_bin": 127,
+      "verbosity": -1,
+      "metric": "None",
+      "objective": "lambdarank",
+      "lambdarank_truncation_level": 20
+    },
+    "best_iteration": 127,
+    "pure_metrics": {
+      "Recall@1": 0.322,
+      "Recall@5": 0.5425,
+      "Recall@10": 0.6375,
+      "Recall@20": 0.726,
+      "Recall@50": 0.84,
+      "Recall@100": 0.9085,
+      "Recall@200": 0.9525
+    },
+    "blended_metrics": {
+      "Recall@1": 0.315,
+      "Recall@5": 0.5415,
+      "Recall@10": 0.63,
+      "Recall@20": 0.7255,
+      "Recall@50": 0.8435,
+      "Recall@100": 0.909,
+      "Recall@200": 0.952
+    },
+    "runtime_seconds": 81.86978435516357
+  }
+]

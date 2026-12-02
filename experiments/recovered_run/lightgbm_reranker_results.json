@@ -1,0 +1,1090 @@
+{
+    "seed": 42,
+    "feature_count": 34,
+    "feature_names": [
+        "word_rank",
+        "char_rank",
+        "neural_rank",
+        "word_reciprocal_rank",
+        "char_reciprocal_rank",
+        "neural_reciprocal_rank",
+        "rrf_score",
+        "retrieval_count",
+        "best_rank",
+        "mean_rank",
+        "word_cosine",
+        "char_cosine",
+        "neural_cosine",
+        "word_gap_from_max",
+        "char_gap_from_max",
+        "neural_gap_from_max",
+        "word_zscore",
+        "char_zscore",
+        "neural_zscore",
+        "title_coverage",
+        "title_jaccard",
+        "title_exact_match",
+        "store_coverage",
+        "store_jaccard",
+        "store_exact_match",
+        "review_title_max",
+        "review_title_mean",
+        "review_title_min",
+        "review_store_max",
+        "review_store_mean",
+        "review_store_min",
+        "query_word_count",
+        "title_word_count",
+        "store_word_count"
+    ],
+    "training_queries": 17426,
+    "training_candidate_pairs": 7222238,
+    "validation_queries": 2000,
+    "rrf_baseline": {
+        "Recall@1": 0.231,
+        "Recall@5": 0.4725,
+        "Recall@10": 0.5765,
+        "Recall@20": 0.6735,
+        "Recall@50": 0.804,
+        "Recall@100": 0.8895,
+        "Recall@200": 0.939
+    },
+    "experiments": [
+        {
+            "configuration": "A_conservative",
+            "parameters": {
+                "num_leaves": 31,
+                "learning_rate": 0.05,
+                "n_estimators": 500,
+                "min_child_samples": 100
+            },
+            "best_iteration": 212,
+            "pure_lightgbm_metrics": {
+                "Recall@1": 0.3145,
+                "Recall@5": 0.53,
+                "Recall@10": 0.62,
+                "Recall@20": 0.713,
+                "Recall@50": 0.8305,
+                "Recall@100": 0.91,
+                "Recall@200": 0.952
+            },
+            "feature_importance": [
+                {
+                    "feature": "rrf_score",
+                    "gain": 951152.7514462471
+                },
+                {
+                    "feature": "best_rank",
+                    "gain": 180977.33458852768
+                },
+                {
+                    "feature": "neural_gap_from_max",
+                    "gain": 143518.77732801437
+                },
+                {
+                    "feature": "word_gap_from_max",
+                    "gain": 69634.52409601212
+                },
+                {
+                    "feature": "store_exact_match",
+                    "gain": 62467.61517429352
+                },
+                {
+                    "feature": "char_gap_from_max",
+                    "gain": 36070.35919332504
+                },
+                {
+                    "feature": "review_store_max",
+                    "gain": 24068.943976402283
+                },
+                {
+                    "feature": "neural_zscore",
+                    "gain": 22920.3076672554
+                },
+                {
+                    "feature": "mean_rank",
+                    "gain": 22335.368163585663
+                },
+                {
+                    "feature": "neural_cosine",
+                    "gain": 21954.12035703659
+                },
+                {
+                    "feature": "title_coverage",
+                    "gain": 20292.12382555008
+                },
+                {
+                    "feature": "title_word_count",
+                    "gain": 15382.357396125793
+                },
+                {
+                    "feature": "title_jaccard",
+                    "gain": 14702.325312137604
+                },
+                {
+                    "feature": "store_coverage",
+                    "gain": 14603.152610778809
+                },
+                {
+                    "feature": "word_zscore",
+                    "gain": 14358.099655628204
+                },
+                {
+                    "feature": "neural_reciprocal_rank",
+                    "gain": 12062.00666809082
+                },
+                {
+                    "feature": "word_reciprocal_rank",
+                    "gain": 10248.9530210495
+                },
+                {
+                    "feature": "char_reciprocal_rank",
+                    "gain": 9333.202880859375
+                },
+                {
+                    "feature": "char_rank",
+                    "gain": 7932.698590755463
+                },
+                {
+                    "feature": "neural_rank",
+                    "gain": 5385.823675632477
+                },
+                {
+                    "feature": "review_title_mean",
+                    "gain": 4684.959810733795
+                },
+                {
+                    "feature": "review_store_mean",
+                    "gain": 4652.190332889557
+                },
+                {
+                    "feature": "char_zscore",
+                    "gain": 4585.741354465485
+                },
+                {
+                    "feature": "store_jaccard",
+                    "gain": 3464.345531463623
+                },
+                {
+                    "feature": "char_cosine",
+                    "gain": 3209.0281834602356
+                },
+                {
+                    "feature": "word_cosine",
+                    "gain": 3096.589282989502
+                },
+                {
+                    "feature": "word_rank",
+                    "gain": 2714.5104990005493
+                },
+                {
+                    "feature": "review_title_min",
+                    "gain": 2245.2680501937866
+                },
+                {
+                    "feature": "store_word_count",
+                    "gain": 2162.893793106079
+                },
+                {
+                    "feature": "review_title_max",
+                    "gain": 2147.32798576355
+                },
+                {
+                    "feature": "retrieval_count",
+                    "gain": 110.65648078918457
+                },
+                {
+                    "feature": "review_store_min",
+                    "gain": 22.071399688720703
+                },
+                {
+                    "feature": "title_exact_match",
+                    "gain": 0.0
+                },
+                {
+                    "feature": "query_word_count",
+                    "gain": 0.0
+                }
+            ],
+            "blend_results": [
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.9,
+                    "rrf_weight": 0.1,
+                    "metrics": {
+                        "Recall@1": 0.3095,
+                        "Recall@5": 0.5325,
+                        "Recall@10": 0.6215,
+                        "Recall@20": 0.714,
+                        "Recall@50": 0.8325,
+                        "Recall@100": 0.9095,
+                        "Recall@200": 0.9515
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.8,
+                    "rrf_weight": 0.2,
+                    "metrics": {
+                        "Recall@1": 0.304,
+                        "Recall@5": 0.525,
+                        "Recall@10": 0.621,
+                        "Recall@20": 0.712,
+                        "Recall@50": 0.832,
+                        "Recall@100": 0.91,
+                        "Recall@200": 0.952
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 1.0,
+                    "rrf_weight": 0.0,
+                    "metrics": {
+                        "Recall@1": 0.3145,
+                        "Recall@5": 0.53,
+                        "Recall@10": 0.62,
+                        "Recall@20": 0.713,
+                        "Recall@50": 0.8305,
+                        "Recall@100": 0.91,
+                        "Recall@200": 0.952
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.7,
+                    "rrf_weight": 0.3,
+                    "metrics": {
+                        "Recall@1": 0.3005,
+                        "Recall@5": 0.521,
+                        "Recall@10": 0.6165,
+                        "Recall@20": 0.71,
+                        "Recall@50": 0.829,
+                        "Recall@100": 0.911,
+                        "Recall@200": 0.9525
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.6,
+                    "rrf_weight": 0.4,
+                    "metrics": {
+                        "Recall@1": 0.291,
+                        "Recall@5": 0.516,
+                        "Recall@10": 0.611,
+                        "Recall@20": 0.7075,
+                        "Recall@50": 0.8295,
+                        "Recall@100": 0.9105,
+                        "Recall@200": 0.9525
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.5,
+                    "rrf_weight": 0.5,
+                    "metrics": {
+                        "Recall@1": 0.282,
+                        "Recall@5": 0.507,
+                        "Recall@10": 0.609,
+                        "Recall@20": 0.702,
+                        "Recall@50": 0.827,
+                        "Recall@100": 0.908,
+                        "Recall@200": 0.9515
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.4,
+                    "rrf_weight": 0.6,
+                    "metrics": {
+                        "Recall@1": 0.2705,
+                        "Recall@5": 0.5025,
+                        "Recall@10": 0.5995,
+                        "Recall@20": 0.6995,
+                        "Recall@50": 0.8255,
+                        "Recall@100": 0.904,
+                        "Recall@200": 0.9505
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.3,
+                    "rrf_weight": 0.7,
+                    "metrics": {
+                        "Recall@1": 0.258,
+                        "Recall@5": 0.491,
+                        "Recall@10": 0.5945,
+                        "Recall@20": 0.6955,
+                        "Recall@50": 0.82,
+                        "Recall@100": 0.901,
+                        "Recall@200": 0.9495
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.2,
+                    "rrf_weight": 0.8,
+                    "metrics": {
+                        "Recall@1": 0.249,
+                        "Recall@5": 0.4865,
+                        "Recall@10": 0.5915,
+                        "Recall@20": 0.6845,
+                        "Recall@50": 0.815,
+                        "Recall@100": 0.8985,
+                        "Recall@200": 0.947
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.1,
+                    "rrf_weight": 0.9,
+                    "metrics": {
+                        "Recall@1": 0.2365,
+                        "Recall@5": 0.476,
+                        "Recall@10": 0.581,
+                        "Recall@20": 0.6785,
+                        "Recall@50": 0.81,
+                        "Recall@100": 0.8945,
+                        "Recall@200": 0.944
+                    },
+                    "model_file": "A_conservative.txt"
+                },
+                {
+                    "configuration": "A_conservative",
+                    "lightgbm_weight": 0.0,
+                    "rrf_weight": 1.0,
+                    "metrics": {
+                        "Recall@1": 0.231,
+                        "Recall@5": 0.4725,
+                        "Recall@10": 0.5765,
+                        "Recall@20": 0.6735,
+                        "Recall@50": 0.804,
+                        "Recall@100": 0.8895,
+                        "Recall@200": 0.939
+                    },
+                    "model_file": "A_conservative.txt"
+                }
+            ],
+            "best_blend": {
+                "configuration": "A_conservative",
+                "lightgbm_weight": 0.9,
+                "rrf_weight": 0.1,
+                "metrics": {
+                    "Recall@1": 0.3095,
+                    "Recall@5": 0.5325,
+                    "Recall@10": 0.6215,
+                    "Recall@20": 0.714,
+                    "Recall@50": 0.8325,
+                    "Recall@100": 0.9095,
+                    "Recall@200": 0.9515
+                },
+                "model_file": "A_conservative.txt"
+            },
+            "runtime_seconds": 71.98832774162292
+        },
+        {
+            "configuration": "B_balanced",
+            "parameters": {
+                "num_leaves": 63,
+                "learning_rate": 0.05,
+                "n_estimators": 700,
+                "min_child_samples": 100
+            },
+            "best_iteration": 112,
+            "pure_lightgbm_metrics": {
+                "Recall@1": 0.3115,
+                "Recall@5": 0.5245,
+                "Recall@10": 0.6185,
+                "Recall@20": 0.709,
+                "Recall@50": 0.8345,
+                "Recall@100": 0.9045,
+                "Recall@200": 0.9525
+            },
+            "feature_importance": [
+                {
+                    "feature": "rrf_score",
+                    "gain": 961302.158867836
+                },
+                {
+                    "feature": "best_rank",
+                    "gain": 228693.81520748138
+                },
+                {
+                    "feature": "neural_gap_from_max",
+                    "gain": 136041.55770492554
+                },
+                {
+                    "feature": "word_gap_from_max",
+                    "gain": 67306.70772743225
+                },
+                {
+                    "feature": "store_exact_match",
+                    "gain": 58253.40256690979
+                },
+                {
+                    "feature": "char_gap_from_max",
+                    "gain": 36516.90782737732
+                },
+                {
+                    "feature": "neural_cosine",
+                    "gain": 24450.76505756378
+                },
+                {
+                    "feature": "neural_zscore",
+                    "gain": 22106.218982696533
+                },
+                {
+                    "feature": "review_store_max",
+                    "gain": 20384.005172729492
+                },
+                {
+                    "feature": "title_coverage",
+                    "gain": 18483.76580619812
+                },
+                {
+                    "feature": "title_jaccard",
+                    "gain": 17575.53301334381
+                },
+                {
+                    "feature": "store_coverage",
+                    "gain": 17315.34105682373
+                },
+                {
+                    "feature": "title_word_count",
+                    "gain": 14668.08362197876
+                },
+                {
+                    "feature": "mean_rank",
+                    "gain": 14302.46308708191
+                },
+                {
+                    "feature": "word_zscore",
+                    "gain": 12613.423117637634
+                },
+                {
+                    "feature": "word_reciprocal_rank",
+                    "gain": 9894.242980957031
+                },
+                {
+                    "feature": "neural_reciprocal_rank",
+                    "gain": 9395.326409339905
+                },
+                {
+                    "feature": "char_reciprocal_rank",
+                    "gain": 8388.157005310059
+                },
+                {
+                    "feature": "neural_rank",
+                    "gain": 6638.053742408752
+                },
+                {
+                    "feature": "review_title_mean",
+                    "gain": 5126.4792013168335
+                },
+                {
+                    "feature": "char_zscore",
+                    "gain": 4718.968888282776
+                },
+                {
+                    "feature": "char_cosine",
+                    "gain": 4392.300101280212
+                },
+                {
+                    "feature": "word_cosine",
+                    "gain": 4318.410307884216
+                },
+                {
+                    "feature": "review_store_mean",
+                    "gain": 4293.2080907821655
+                },
+                {
+                    "feature": "char_rank",
+                    "gain": 4178.357569694519
+                },
+                {
+                    "feature": "review_title_max",
+                    "gain": 3155.0881900787354
+                },
+                {
+                    "feature": "store_jaccard",
+                    "gain": 3095.8907995224
+                },
+                {
+                    "feature": "review_title_min",
+                    "gain": 2660.053900718689
+                },
+                {
+                    "feature": "store_word_count",
+                    "gain": 2579.384204864502
+                },
+                {
+                    "feature": "word_rank",
+                    "gain": 2574.8577070236206
+                },
+                {
+                    "feature": "retrieval_count",
+                    "gain": 52.87869930267334
+                },
+                {
+                    "feature": "review_store_min",
+                    "gain": 11.046299934387207
+                },
+                {
+                    "feature": "title_exact_match",
+                    "gain": 0.0
+                },
+                {
+                    "feature": "query_word_count",
+                    "gain": 0.0
+                }
+            ],
+            "blend_results": [
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.9,
+                    "rrf_weight": 0.1,
+                    "metrics": {
+                        "Recall@1": 0.3055,
+                        "Recall@5": 0.529,
+                        "Recall@10": 0.6195,
+                        "Recall@20": 0.7095,
+                        "Recall@50": 0.835,
+                        "Recall@100": 0.9065,
+                        "Recall@200": 0.952
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.8,
+                    "rrf_weight": 0.2,
+                    "metrics": {
+                        "Recall@1": 0.304,
+                        "Recall@5": 0.528,
+                        "Recall@10": 0.619,
+                        "Recall@20": 0.708,
+                        "Recall@50": 0.8325,
+                        "Recall@100": 0.908,
+                        "Recall@200": 0.952
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 1.0,
+                    "rrf_weight": 0.0,
+                    "metrics": {
+                        "Recall@1": 0.3115,
+                        "Recall@5": 0.5245,
+                        "Recall@10": 0.6185,
+                        "Recall@20": 0.709,
+                        "Recall@50": 0.8345,
+                        "Recall@100": 0.9045,
+                        "Recall@200": 0.9525
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.7,
+                    "rrf_weight": 0.3,
+                    "metrics": {
+                        "Recall@1": 0.3015,
+                        "Recall@5": 0.526,
+                        "Recall@10": 0.618,
+                        "Recall@20": 0.706,
+                        "Recall@50": 0.832,
+                        "Recall@100": 0.9095,
+                        "Recall@200": 0.953
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.6,
+                    "rrf_weight": 0.4,
+                    "metrics": {
+                        "Recall@1": 0.2915,
+                        "Recall@5": 0.521,
+                        "Recall@10": 0.6135,
+                        "Recall@20": 0.7085,
+                        "Recall@50": 0.83,
+                        "Recall@100": 0.9085,
+                        "Recall@200": 0.9525
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.5,
+                    "rrf_weight": 0.5,
+                    "metrics": {
+                        "Recall@1": 0.283,
+                        "Recall@5": 0.513,
+                        "Recall@10": 0.6085,
+                        "Recall@20": 0.704,
+                        "Recall@50": 0.828,
+                        "Recall@100": 0.908,
+                        "Recall@200": 0.9525
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.4,
+                    "rrf_weight": 0.6,
+                    "metrics": {
+                        "Recall@1": 0.2725,
+                        "Recall@5": 0.5055,
+                        "Recall@10": 0.601,
+                        "Recall@20": 0.699,
+                        "Recall@50": 0.825,
+                        "Recall@100": 0.9075,
+                        "Recall@200": 0.951
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.3,
+                    "rrf_weight": 0.7,
+                    "metrics": {
+                        "Recall@1": 0.2575,
+                        "Recall@5": 0.4955,
+                        "Recall@10": 0.5945,
+                        "Recall@20": 0.696,
+                        "Recall@50": 0.8205,
+                        "Recall@100": 0.904,
+                        "Recall@200": 0.95
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.2,
+                    "rrf_weight": 0.8,
+                    "metrics": {
+                        "Recall@1": 0.25,
+                        "Recall@5": 0.4855,
+                        "Recall@10": 0.589,
+                        "Recall@20": 0.6865,
+                        "Recall@50": 0.8145,
+                        "Recall@100": 0.9005,
+                        "Recall@200": 0.9455
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.1,
+                    "rrf_weight": 0.9,
+                    "metrics": {
+                        "Recall@1": 0.2385,
+                        "Recall@5": 0.476,
+                        "Recall@10": 0.5805,
+                        "Recall@20": 0.6785,
+                        "Recall@50": 0.809,
+                        "Recall@100": 0.894,
+                        "Recall@200": 0.9435
+                    },
+                    "model_file": "B_balanced.txt"
+                },
+                {
+                    "configuration": "B_balanced",
+                    "lightgbm_weight": 0.0,
+                    "rrf_weight": 1.0,
+                    "metrics": {
+                        "Recall@1": 0.231,
+                        "Recall@5": 0.4725,
+                        "Recall@10": 0.5765,
+                        "Recall@20": 0.6735,
+                        "Recall@50": 0.804,
+                        "Recall@100": 0.8895,
+                        "Recall@200": 0.939
+                    },
+                    "model_file": "B_balanced.txt"
+                }
+            ],
+            "best_blend": {
+                "configuration": "B_balanced",
+                "lightgbm_weight": 0.9,
+                "rrf_weight": 0.1,
+                "metrics": {
+                    "Recall@1": 0.3055,
+                    "Recall@5": 0.529,
+                    "Recall@10": 0.6195,
+                    "Recall@20": 0.7095,
+                    "Recall@50": 0.835,
+                    "Recall@100": 0.9065,
+                    "Recall@200": 0.952
+                },
+                "model_file": "B_balanced.txt"
+            },
+            "runtime_seconds": 55.508705377578735
+        },
+        {
+            "configuration": "C_complex",
+            "parameters": {
+                "num_leaves": 127,
+                "learning_rate": 0.03,
+                "n_estimators": 1000,
+                "min_child_samples": 150
+            },
+            "best_iteration": 232,
+            "pure_lightgbm_metrics": {
+                "Recall@1": 0.307,
+                "Recall@5": 0.517,
+                "Recall@10": 0.612,
+                "Recall@20": 0.713,
+                "Recall@50": 0.834,
+                "Recall@100": 0.909,
+                "Recall@200": 0.951
+            },
+            "feature_importance": [
+                {
+                    "feature": "rrf_score",
+                    "gain": 1727612.2764716148
+                },
+                {
+                    "feature": "best_rank",
+                    "gain": 415394.0649290085
+                },
+                {
+                    "feature": "neural_gap_from_max",
+                    "gain": 241707.27326917648
+                },
+                {
+                    "feature": "word_gap_from_max",
+                    "gain": 119680.42784023285
+                },
+                {
+                    "feature": "store_exact_match",
+                    "gain": 89947.37480831146
+                },
+                {
+                    "feature": "char_gap_from_max",
+                    "gain": 73457.28646278381
+                },
+                {
+                    "feature": "neural_cosine",
+                    "gain": 47492.898873806
+                },
+                {
+                    "feature": "title_jaccard",
+                    "gain": 46671.85698747635
+                },
+                {
+                    "feature": "neural_zscore",
+                    "gain": 44387.656433582306
+                },
+                {
+                    "feature": "title_coverage",
+                    "gain": 41929.938477516174
+                },
+                {
+                    "feature": "store_coverage",
+                    "gain": 38252.993074417114
+                },
+                {
+                    "feature": "title_word_count",
+                    "gain": 36208.803133010864
+                },
+                {
+                    "feature": "word_zscore",
+                    "gain": 33364.4495511055
+                },
+                {
+                    "feature": "review_store_max",
+                    "gain": 32611.0109500885
+                },
+                {
+                    "feature": "neural_reciprocal_rank",
+                    "gain": 21029.228597164154
+                },
+                {
+                    "feature": "review_title_mean",
+                    "gain": 20957.321116924286
+                },
+                {
+                    "feature": "word_cosine",
+                    "gain": 19367.1327252388
+                },
+                {
+                    "feature": "char_reciprocal_rank",
+                    "gain": 18619.744462013245
+                },
+                {
+                    "feature": "char_cosine",
+                    "gain": 18274.20150566101
+                },
+                {
+                    "feature": "word_reciprocal_rank",
+                    "gain": 17072.229894161224
+                },
+                {
+                    "feature": "review_title_max",
+                    "gain": 16746.291648864746
+                },
+                {
+                    "feature": "char_zscore",
+                    "gain": 15590.900500774384
+                },
+                {
+                    "feature": "neural_rank",
+                    "gain": 13139.770403862
+                },
+                {
+                    "feature": "mean_rank",
+                    "gain": 12106.537386894226
+                },
+                {
+                    "feature": "review_title_min",
+                    "gain": 12073.13713645935
+                },
+                {
+                    "feature": "word_rank",
+                    "gain": 9510.422319889069
+                },
+                {
+                    "feature": "store_jaccard",
+                    "gain": 8499.722269058228
+                },
+                {
+                    "feature": "char_rank",
+                    "gain": 7938.8566637039185
+                },
+                {
+                    "feature": "store_word_count",
+                    "gain": 6882.986330032349
+                },
+                {
+                    "feature": "review_store_mean",
+                    "gain": 6735.98197555542
+                },
+                {
+                    "feature": "retrieval_count",
+                    "gain": 542.4997386932373
+                },
+                {
+                    "feature": "review_store_min",
+                    "gain": 150.20628833770752
+                },
+                {
+                    "feature": "title_exact_match",
+                    "gain": 0.0
+                },
+                {
+                    "feature": "query_word_count",
+                    "gain": 0.0
+                }
+            ],
+            "blend_results": [
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.9,
+                    "rrf_weight": 0.1,
+                    "metrics": {
+                        "Recall@1": 0.3065,
+                        "Recall@5": 0.522,
+                        "Recall@10": 0.6155,
+                        "Recall@20": 0.714,
+                        "Recall@50": 0.835,
+                        "Recall@100": 0.911,
+                        "Recall@200": 0.951
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.8,
+                    "rrf_weight": 0.2,
+                    "metrics": {
+                        "Recall@1": 0.306,
+                        "Recall@5": 0.52,
+                        "Recall@10": 0.6125,
+                        "Recall@20": 0.712,
+                        "Recall@50": 0.8345,
+                        "Recall@100": 0.9115,
+                        "Recall@200": 0.9515
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 1.0,
+                    "rrf_weight": 0.0,
+                    "metrics": {
+                        "Recall@1": 0.307,
+                        "Recall@5": 0.517,
+                        "Recall@10": 0.612,
+                        "Recall@20": 0.713,
+                        "Recall@50": 0.834,
+                        "Recall@100": 0.909,
+                        "Recall@200": 0.951
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.6,
+                    "rrf_weight": 0.4,
+                    "metrics": {
+                        "Recall@1": 0.288,
+                        "Recall@5": 0.5165,
+                        "Recall@10": 0.611,
+                        "Recall@20": 0.7075,
+                        "Recall@50": 0.831,
+                        "Recall@100": 0.9085,
+                        "Recall@200": 0.953
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.7,
+                    "rrf_weight": 0.3,
+                    "metrics": {
+                        "Recall@1": 0.2975,
+                        "Recall@5": 0.52,
+                        "Recall@10": 0.611,
+                        "Recall@20": 0.7095,
+                        "Recall@50": 0.833,
+                        "Recall@100": 0.912,
+                        "Recall@200": 0.952
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.5,
+                    "rrf_weight": 0.5,
+                    "metrics": {
+                        "Recall@1": 0.282,
+                        "Recall@5": 0.5055,
+                        "Recall@10": 0.607,
+                        "Recall@20": 0.706,
+                        "Recall@50": 0.8285,
+                        "Recall@100": 0.908,
+                        "Recall@200": 0.9515
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.4,
+                    "rrf_weight": 0.6,
+                    "metrics": {
+                        "Recall@1": 0.269,
+                        "Recall@5": 0.501,
+                        "Recall@10": 0.599,
+                        "Recall@20": 0.699,
+                        "Recall@50": 0.8255,
+                        "Recall@100": 0.9085,
+                        "Recall@200": 0.951
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.3,
+                    "rrf_weight": 0.7,
+                    "metrics": {
+                        "Recall@1": 0.2575,
+                        "Recall@5": 0.4925,
+                        "Recall@10": 0.594,
+                        "Recall@20": 0.6945,
+                        "Recall@50": 0.821,
+                        "Recall@100": 0.903,
+                        "Recall@200": 0.948
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.2,
+                    "rrf_weight": 0.8,
+                    "metrics": {
+                        "Recall@1": 0.249,
+                        "Recall@5": 0.487,
+                        "Recall@10": 0.5885,
+                        "Recall@20": 0.686,
+                        "Recall@50": 0.8155,
+                        "Recall@100": 0.897,
+                        "Recall@200": 0.946
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.1,
+                    "rrf_weight": 0.9,
+                    "metrics": {
+                        "Recall@1": 0.2385,
+                        "Recall@5": 0.4755,
+                        "Recall@10": 0.581,
+                        "Recall@20": 0.678,
+                        "Recall@50": 0.8095,
+                        "Recall@100": 0.8945,
+                        "Recall@200": 0.9435
+                    },
+                    "model_file": "C_complex.txt"
+                },
+                {
+                    "configuration": "C_complex",
+                    "lightgbm_weight": 0.0,
+                    "rrf_weight": 1.0,
+                    "metrics": {
+                        "Recall@1": 0.231,
+                        "Recall@5": 0.4725,
+                        "Recall@10": 0.5765,
+                        "Recall@20": 0.6735,
+                        "Recall@50": 0.804,
+                        "Recall@100": 0.8895,
+                        "Recall@200": 0.939
+                    },
+                    "model_file": "C_complex.txt"
+                }
+            ],
+            "best_blend": {
+                "configuration": "C_complex",
+                "lightgbm_weight": 0.9,
+                "rrf_weight": 0.1,
+                "metrics": {
+                    "Recall@1": 0.3065,
+                    "Recall@5": 0.522,
+                    "Recall@10": 0.6155,
+                    "Recall@20": 0.714,
+                    "Recall@50": 0.835,
+                    "Recall@100": 0.911,
+                    "Recall@200": 0.951
+                },
+                "model_file": "C_complex.txt"
+            },
+            "runtime_seconds": 101.52266883850098
+        }
+    ],
+    "best_configuration": {
+        "configuration": "A_conservative",
+        "lightgbm_weight": 0.9,
+        "rrf_weight": 0.1,
+        "metrics": {
+            "Recall@1": 0.3095,
+            "Recall@5": 0.5325,
+            "Recall@10": 0.6215,
+            "Recall@20": 0.714,
+            "Recall@50": 0.8325,
+            "Recall@100": 0.9095,
+            "Recall@200": 0.9515
+        },
+        "model_file": "A_conservative.txt"
+    },
+    "total_runtime_seconds": 233.27565836906433
+}

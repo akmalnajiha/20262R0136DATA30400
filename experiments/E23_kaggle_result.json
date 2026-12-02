@@ -1,0 +1,7 @@
+{
+  "experiment": "E23",
+  "validation_recall_at_10": 0.6860,
+  "kaggle_public_score": 0.70389,
+  "submission": "submissions/optimized/E23/2024320321_final.csv",
+  "seed": 42
+}

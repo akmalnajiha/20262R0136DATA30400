@@ -235,3 +235,8 @@ submissions/
 # API keys
 .env
 
+
+# Generated archives and experiment logs
+*.zip
+*.tar.gz
+logs/

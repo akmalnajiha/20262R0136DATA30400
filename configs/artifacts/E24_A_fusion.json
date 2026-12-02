@@ -1,0 +1,14 @@
+{
+  "name": "E24_A",
+  "configuration": "E23_alt3",
+  "rrf_k": 5,
+  "rank_ce_weight": 0.43,
+  "score_ce_weight": 0.5,
+  "score_mix": 0.75,
+  "Recall@1": 0.3635,
+  "Recall@5": 0.601,
+  "Recall@10": 0.6885,
+  "Recall@20": 0.77,
+  "Recall@50": 0.868,
+  "Recall@100": 0.912
+}

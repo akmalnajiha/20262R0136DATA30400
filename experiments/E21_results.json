@@ -1,0 +1,32 @@
+[
+  {
+    "name": "original",
+    "Recall@1": 0.3095,
+    "Recall@5": 0.5325,
+    "Recall@10": 0.6215,
+    "Recall@20": 0.714,
+    "Recall@50": 0.8325,
+    "Recall@100": 0.9095,
+    "Recall@200": 0.9515
+  },
+  {
+    "name": "E21_A",
+    "Recall@1": 0.3095,
+    "Recall@5": 0.5295,
+    "Recall@10": 0.621,
+    "Recall@20": 0.715,
+    "Recall@50": 0.833,
+    "Recall@100": 0.9085,
+    "Recall@200": 0.9565
+  },
+  {
+    "name": "E21_B",
+    "Recall@1": 0.307,
+    "Recall@5": 0.5245,
+    "Recall@10": 0.6205,
+    "Recall@20": 0.7135,
+    "Recall@50": 0.8375,
+    "Recall@100": 0.9105,
+    "Recall@200": 0.9555
+  }
+]
