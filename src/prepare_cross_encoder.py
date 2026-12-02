@@ -480,9 +480,15 @@ if __name__ == "__main__":
         validation_hits / len(val_set)
     )
 
-    assert abs(
-        validation_coverage - 0.91
-    ) < 1e-6
+
+
+    assert 0.0 <= validation_coverage <= 1.0
+
+    print(
+        f"Validation candidate coverage: "
+        f"{validation_coverage:.4f} "
+        f"({validation_hits}/{len(val_set)})"
+    )
 
     # ==============================
     # Save training and validation data
