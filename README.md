@@ -187,13 +187,3 @@ This archive contains additional feature resources,
 cross-encoder caches and training feature metadata
 required by the inference pipeline.
 
-### Additional Inference Dependencies
-
-Download inference_dependencies.tar from the same
-Google Drive folder and extract it:
-
-    tar -xf inference_dependencies.tar
-
-This archive contains additional feature resources,
-cross-encoder caches and training feature metadata
-required by the inference pipeline.
